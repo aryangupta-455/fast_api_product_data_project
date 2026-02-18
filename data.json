@@ -1,0 +1,132 @@
+{
+    "P001": {
+        "name": "Laptop",
+        "category": "Electronics",
+        "price": 1200,
+        "stock": 10,
+        "weight": 2.5,
+        "dimensions": "35x25x2 cm",
+        "rating": 4.5,
+        "verdict": "In Stock"
+    },
+    "P002": {
+        "name": "Smartphone",
+        "category": "Electronics",
+        "price": 800,
+        "stock": 25,
+        "weight": 0.18,
+        "dimensions": "15x7x0.8 cm",
+        "rating": 4.7,
+        "verdict": "In Stock"
+    },
+    "P003": {
+        "name": "Desk Chair",
+        "category": "Furniture",
+        "price": 150,
+        "stock": 5,
+        "weight": 15,
+        "dimensions": "60x60x120 cm",
+        "rating": 4.2,
+        "verdict": "Low Stock"
+    },
+    "P004": {
+        "name": "Monitor",
+        "category": "Electronics",
+        "price": 300,
+        "stock": 0,
+        "weight": 4.2,
+        "dimensions": "50x30x5 cm",
+        "rating": 4.6,
+        "verdict": "Out of Stock"
+    },
+    "P005": {
+        "name": "Office Desk",
+        "category": "Furniture",
+        "price": 250,
+        "stock": 8,
+        "weight": 20,
+        "dimensions": "120x60x75 cm",
+        "rating": 4.4,
+        "verdict": "In Stock"
+    },
+    "P006": {
+        "name": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 25,
+        "stock": 50,
+        "weight": 0.1,
+        "dimensions": "11x6x4 cm",
+        "rating": 4.3,
+        "verdict": "In Stock"
+    },
+    "P007": {
+        "name": "Keyboard",
+        "category": "Electronics",
+        "price": 45,
+        "stock": 30,
+        "weight": 0.9,
+        "dimensions": "45x15x3 cm",
+        "rating": 4.4,
+        "verdict": "In Stock"
+    },
+    "P008": {
+        "name": "Bookshelf",
+        "category": "Furniture",
+        "price": 120,
+        "stock": 2,
+        "weight": 25,
+        "dimensions": "80x30x180 cm",
+        "rating": 4.1,
+        "verdict": "Low Stock"
+    },
+    "P009": {
+        "name": "Headphones",
+        "category": "Electronics",
+        "price": 150,
+        "stock": 15,
+        "weight": 0.35,
+        "dimensions": "20x18x8 cm",
+        "rating": 4.5,
+        "verdict": "In Stock"
+    },
+    "P010": {
+        "name": "Coffee Table",
+        "category": "Furniture",
+        "price": 180,
+        "stock": 0,
+        "weight": 12,
+        "dimensions": "100x50x45 cm",
+        "rating": 4.2,
+        "verdict": "Out of Stock"
+    },
+    "P011": {
+        "name": "Smartphone",
+        "category": "Electronics",
+        "price": 800,
+        "stock": 25,
+        "weight": 0.2,
+        "dimensions": "15x7x0.8 cm",
+        "rating": 4.7,
+        "verdict": "In Stock"
+    },
+    "P012": {
+        "name": "Laptop",
+        "category": "Electronics",
+        "price": 500,
+        "stock": 3,
+        "weight": 2.5,
+        "dimensions": "33x33x34 cm",
+        "rating": 4.3,
+        "verdict": "In stock"
+    },
+    "P013": {
+        "name": "keyboard",
+        "category": "Electronics",
+        "price": 500,
+        "stock": 3,
+        "weight": 0.9,
+        "dimensions": "25x33x34 cm",
+        "rating": 4.3,
+        "verdict": "In stock"
+    }
+}
